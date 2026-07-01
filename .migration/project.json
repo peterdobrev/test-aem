@@ -1,0 +1,8 @@
+{
+  "sites": {
+    "test-aem": {
+      "previewOrg": "peterdobrev",
+      "previewSite": "test-aem"
+    }
+  }
+}
